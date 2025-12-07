@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "eS820v2nK3zGbMpWzl0vFJKkOYtPgIcehPSBXEiTLDs=",
+  "Source": "MyTranslatorService",
+  "BasePath": "_content/MyTranslatorService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\services\\concrete\\languageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\services\\concrete\\languageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\models\\translation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\models\\translation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\models\\translationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\models\\translationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\dtos\\translationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\dtos\\translationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\it step\\my drive\\azure\\lessons\\mytranslatorservice\\mytranslatorservice\\controllers\\translationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67862CE0-A58E-413C-BEBE-E2302BF4AFDA}|MyTranslatorService\\MyTranslatorService.csproj|solutionrelative:mytranslatorservice\\controllers\\translationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Program.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Program.cs",
+              "RelativeToolTip": "MyTranslatorService\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:59:24.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TranslationController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Controllers\\TranslationController.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Controllers\\TranslationController.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Controllers\\TranslationController.cs",
+              "RelativeToolTip": "MyTranslatorService\\Controllers\\TranslationController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:59:15.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TranslationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Dtos\\TranslationRequest.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Dtos\\TranslationRequest.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Dtos\\TranslationRequest.cs",
+              "RelativeToolTip": "MyTranslatorService\\Dtos\\TranslationRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:59:09.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TranslationResult.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Models\\TranslationResult.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Models\\TranslationResult.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Models\\TranslationResult.cs",
+              "RelativeToolTip": "MyTranslatorService\\Models\\TranslationResult.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:59:02.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Translation.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Models\\Translation.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Models\\Translation.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Models\\Translation.cs",
+              "RelativeToolTip": "MyTranslatorService\\Models\\Translation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T05:58:54.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\appsettings.json",
+              "RelativeDocumentMoniker": "MyTranslatorService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\appsettings.json",
+              "RelativeToolTip": "MyTranslatorService\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-12T04:34:31.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LanguageService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Services\\Concrete\\LanguageService.cs",
+              "RelativeDocumentMoniker": "MyTranslatorService\\Services\\Concrete\\LanguageService.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\IT STEP\\My Drive\\Azure\\Lessons\\MyTranslatorService\\MyTranslatorService\\Services\\Concrete\\LanguageService.cs",
+              "RelativeToolTip": "MyTranslatorService\\Services\\Concrete\\LanguageService.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAQwDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T04:28:54.02Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
